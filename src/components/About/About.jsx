@@ -2,11 +2,12 @@ import React from 'react'
 import { TypeAnimation } from "react-type-animation"
 import Tilt from "react-parallax-tilt"
 import profileImage from "../../assets/Profile2.jpg"
+import {motion} from "framer-motion"
 
 function About() {
   return (
     <section id='about' className='py-4 px-[7vw] md:px-[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-32'>
-      <div className='flex flex-col-reverse md:flex-row justify-between items-center gap-8 md:gap-16'>
+      <motion.div initial={{opacity:0,y:100}} transition={{duration:1.5}} whileInView={{opacity:1,y:0}} viewport={{once:true}} className='flex flex-col-reverse md:flex-row justify-between items-center gap-8 md:gap-16'>
 
         {/* left side */}
         <div className='md:w-1/2 text-center md:text-left mt-8 md:mt-0'>
@@ -70,7 +71,7 @@ function About() {
         </Tilt>
         </div>
 
-      </div>
+      </motion.div>
     </section>
   )
 }

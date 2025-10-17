@@ -1,5 +1,7 @@
 import React, { useState } from 'react'
 import {projects} from "../../constant"
+import {motion} from "framer-motion"
+
 
 function Work() {
 
@@ -14,7 +16,10 @@ const handleCrossModel=(project)=>{
 }
 
   return (
-    <section id='work' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans relative'> 
+    <motion.section 
+      initial={{opacity:0,x:200}} transition={{duration:1}} whileInView={{opacity:1,x:0}} viewport={{once:true}}
+
+    id='work' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans relative'> 
 
     {/* secion Title */}
     <div className='text-center mb-16'>
@@ -96,7 +101,7 @@ const handleCrossModel=(project)=>{
         </div>
       )
     }
-    </section>
+    </motion.section>
   
   )
 }

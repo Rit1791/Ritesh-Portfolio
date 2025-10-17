@@ -2,6 +2,8 @@ import React, { useRef, useState } from 'react'
 import {ToastContainer,toast} from "react-toastify"
 import "react-toastify/dist/ReactToastify.css"
 import emailjs from "@emailjs/browser"
+import {motion} from "framer-motion"
+
 
 function Contact() {
 
@@ -47,7 +49,9 @@ function Contact() {
   }
 
   return (
-    <section id='contact' 
+    <motion.section
+    initial={{opacity:0,y:100}} transition={{duration:1}} whileInView={{opacity:1,y:0}} viewport={{once:true}}
+    id='contact' 
     className='flex flex-col items-center justify-center py-24 px-[12vw] md:px-[7vw] lg:px-[20vw]'>
       <ToastContainer></ToastContainer>
 
@@ -77,7 +81,7 @@ function Contact() {
         </form>
       </div>
 
-    </section>
+    </motion.section>
   )
 }
 

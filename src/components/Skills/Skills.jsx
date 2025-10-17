@@ -1,9 +1,12 @@
 import React from "react";
 import { SkillsInfo } from "../../constant";
 import Tilt from "react-parallax-tilt";
+import {motion} from "framer-motion"
+
 
 const Skills = () => (
-  <section
+  <motion.section
+  initial={{opacity:0,x:200}} transition={{duration:1}} whileInView={{opacity:1,x:0}} viewport={{once:true}}
     id="skills"
     className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans bg-skills-gradient clip-path-custom"
   >
@@ -59,7 +62,7 @@ const Skills = () => (
         </div>
       ))}
     </div>
-  </section>
+  </motion.section>
 );
 
 export default Skills;

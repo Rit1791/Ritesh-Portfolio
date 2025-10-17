@@ -1,9 +1,14 @@
 import React from 'react'
 import { education } from "../../constant"
+import {motion} from "framer-motion"
+
 
 function Education() {
   return (
-    <section id='education' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-3'>
+    <motion.section
+    initial={{opacity:0,x:-200}} transition={{duration:1}} whileInView={{opacity:1,x:0}} viewport={{once:true}}
+
+    id='education' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custom-3'>
 
       {/* section title */}
       <div className='text-center mb-16'>
@@ -60,7 +65,7 @@ function Education() {
           ))
         }
       </div>
-    </section>
+    </motion.section>
   )
 }
 

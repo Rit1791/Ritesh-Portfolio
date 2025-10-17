@@ -32,7 +32,6 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 import postgreLogo from './assets/tech_logo/postgre.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
-import jupyter from "./assets/tech_logo/jupyter.svg"
 
 // Experience Section Logo's
 import webverseLogo from './assets/company_logo/webverse_logo.png';

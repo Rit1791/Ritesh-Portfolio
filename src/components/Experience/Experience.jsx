@@ -1,11 +1,15 @@
 import React, { useState } from 'react'
 import {experiences} from "../../constant"
+import {motion} from "framer-motion"
+
 
 function Experience() {
   const[single,setSingle]=useState(experiences.length==1)
 
   return (
-    <section id='experience' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custo-2'>
+    <motion.section 
+    initial={{opacity:0,x:-200}} transition={{duration:1}} whileInView={{opacity:1,x:0}} viewport={{once:true}}
+    id='experience' className='py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[16vw] font-sans bg-skills-gradient clip-path-custo-2'>
 
       {/* section title */}
       <div className='text-center mb-16'>
@@ -70,7 +74,7 @@ function Experience() {
         ))
       }
       </div>
-      </section>
+      </motion.section>
   )
 }
 
